@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "open-pages": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["src/mcp/index.js"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
